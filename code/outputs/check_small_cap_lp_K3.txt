@@ -1,0 +1,26 @@
+$ python3 -I check_small_cap_lp.py 3 12
+K=3: 275083 words infeasible (status not optimal)
+K=3: words solved in floating point = 1841 (all words beginning with A); best float value = 0.528571428571; time 3889.9s
+  re-solved exactly: 40 best words; best exact value = 37/70 (float 0.528571428571); float gap to next word below the top group = 1.071e-02
+K=3: best weak value = 37/70 = 0.5285714286; 4p = 4/7; lower bound on V*-V_K: 4p - best = 3/70 = 0.0428571429; times K^2 = 0.385714
+best scheme:
+  word (activation order): A1 B1 C1 D1 A2 B2 C2
+  state G  labels A1B1C3D2 mass 2/35
+  state G  labels A2B2C3D2 mass 3/35
+  state M  labels A2B1C3D2 mass 2/35
+  state M  labels A3B3C3D2 mass 3/35
+  state H  labels A1B3C1D2 mass 1/35
+  state H  labels A3B3C3D2 mass 4/35
+  state W  labels A3B2C3D2 mass 3/35
+  state W  labels A3B3C3D2 mass 2/35
+  state E1 labels A3B3C1D1 mass 1/35
+  state E1 labels A3B3C3D2 mass 4/35
+  state F1 labels A2B3C2D1 mass 1/35
+  state F1 labels A3B3C3D2 mass 4/35
+  state U1 labels A3B3C2D2 mass 1/35
+  state U1 labels A3B3C3D2 mass 4/35
+time 5195.8s
+
+real	86m50.462s
+user	0m0.077s
+sys	0m0.233s

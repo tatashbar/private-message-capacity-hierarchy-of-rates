@@ -1,0 +1,11 @@
+$ python3 -I check_game_and_ordered_lp.py 3
+d=2: players=4 states=7 prior=1/7 complementarity_checks=336 monotonicity_checks=224 ordered_lists_scored=455 score_claims=OK
+d=3: players=6 states=10 prior=1/10 complementarity_checks=4800 monotonicity_checks=1920 ordered_lists_scored=19570 score_claims=OK
+d=2: ordered LP variables=455 status=optimal exact_optimum=4/7 4p=4/7 dual_certificate=4/7 pivots=25 equal=True
+d=3: ordered LP variables=19570 status=optimal exact_optimum=2/5 4p=2/5 dual_certificate=2/5 pivots=39 equal=True
+time 176.1s
+ALL CHECKS PASSED
+
+real	3m7.585s
+user	0m0.092s
+sys	0m0.249s

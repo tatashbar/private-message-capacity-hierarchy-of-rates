@@ -1,0 +1,7 @@
+$ python3 -I check_two_player_prices.py
+Two-player price geometry: all cross inequalities on 39 inverse-rate charts PASS
+Open logarithmic control: no crossing parallel pair PASS
+
+real	0m42.227s
+user	0m0.045s
+sys	0m0.233s

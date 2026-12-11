@@ -1,0 +1,18 @@
+$ python3 -I check_two_player_small_cap.py inverse 12 4
+inverse K=1: best over alternating words = 0 (0.0000000000); V* - best = 1.000000e+00; all 5 words agree; gap*K = 1.0000; gap ratio to K-1: - [0.0s]
+inverse K=2: best over alternating words = 3/4 (0.7500000000); V* - best = 2.500000e-01; all 19 words agree; gap*K = 0.5000; gap ratio to K-1: 0.2500 [0.3s]
+inverse K=3: best over alternating words = 9/10 (0.9000000000); V* - best = 1.000000e-01; all 69 words agree; gap*K = 0.3000; gap ratio to K-1: 0.4000 [2.2s]
+inverse K=4: best over alternating words = 15/16 (0.9375000000); V* - best = 6.250000e-02; all 251 words agree; gap*K = 0.2500; gap ratio to K-1: 0.6250 [9.2s]
+inverse K=5: best over alternating words = 21/22 (0.9545454545); V* - best = 4.545455e-02; gap*K = 0.2273; gap ratio to K-1: 0.7273 [1.3s]
+inverse K=6: best over alternating words = 27/28 (0.9642857143); V* - best = 3.571429e-02; gap*K = 0.2143; gap ratio to K-1: 0.7857 [2.4s]
+inverse K=7: best over alternating words = 33/34 (0.9705882353); V* - best = 2.941176e-02; gap*K = 0.2059; gap ratio to K-1: 0.8235 [5.9s]
+inverse K=8: best over alternating words = 39/40 (0.9750000000); V* - best = 2.500000e-02; gap*K = 0.2000; gap ratio to K-1: 0.8500 [29.3s]
+inverse K=9: best over alternating words = 45/46 (0.9782608696); V* - best = 2.173913e-02; gap*K = 0.1957; gap ratio to K-1: 0.8696 [33.4s]
+inverse K=10: best over alternating words = 51/52 (0.9807692308); V* - best = 1.923077e-02; gap*K = 0.1923; gap ratio to K-1: 0.8846 [22.6s]
+inverse K=11: best over alternating words = 57/58 (0.9827586207); V* - best = 1.724138e-02; gap*K = 0.1897; gap ratio to K-1: 0.8966 [62.1s]
+inverse K=12: best over alternating words = 63/64 (0.9843750000); V* - best = 1.562500e-02; gap*K = 0.1875; gap ratio to K-1: 0.9062 [53.8s]
+time 222.6s
+
+real	3m46.052s
+user	0m0.139s
+sys	0m0.185s

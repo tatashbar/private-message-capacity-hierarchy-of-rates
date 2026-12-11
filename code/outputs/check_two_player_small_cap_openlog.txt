@@ -1,0 +1,16 @@
+$ python3 -I check_two_player_small_cap.py openlog 10 4
+openlog K=1: best over alternating words = 0 (0.0000000000); V* - best = 6.400000e-01; all 5 words agree; gap*K = 0.6400; gap ratio to K-1: - [0.0s]
+openlog K=2: best over alternating words = 77/200 (0.3850000000); V* - best = 2.550000e-01; all 19 words agree; gap*K = 0.5100; gap ratio to K-1: 0.3984 [0.1s]
+openlog K=3: best over alternating words = 461/800 (0.5762500000); V* - best = 6.375000e-02; all 69 words agree; gap*K = 0.1913; gap ratio to K-1: 0.2500 [0.4s]
+openlog K=4: best over alternating words = 1997/3200 (0.6240625000); V* - best = 1.593750e-02; all 251 words agree; gap*K = 0.0638; gap ratio to K-1: 0.2500 [2.9s]
+openlog K=5: best over alternating words = 8141/12800 (0.6360156250); V* - best = 3.984375e-03; gap*K = 0.0199; gap ratio to K-1: 0.2500 [0.5s]
+openlog K=6: best over alternating words = 32717/51200 (0.6390039063); V* - best = 9.960938e-04; gap*K = 0.0060; gap ratio to K-1: 0.2500 [0.7s]
+openlog K=7: best over alternating words = 131021/204800 (0.6397509766); V* - best = 2.490234e-04; gap*K = 0.0017; gap ratio to K-1: 0.2500 [1.2s]
+openlog K=8: best over alternating words = 524237/819200 (0.6399377441); V* - best = 6.225586e-05; gap*K = 0.0005; gap ratio to K-1: 0.2500 [1.9s]
+openlog K=9: best over alternating words = 2097101/3276800 (0.6399844360); V* - best = 1.556396e-05; gap*K = 0.0001; gap ratio to K-1: 0.2500 [3.0s]
+openlog K=10: best over alternating words = 8388557/13107200 (0.6399961090); V* - best = 3.890991e-06; gap*K = 0.0000; gap ratio to K-1: 0.2500 [6.2s]
+time 17.0s
+
+real	0m18.502s
+user	0m0.123s
+sys	0m0.202s

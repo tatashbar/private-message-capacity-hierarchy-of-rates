@@ -1,0 +1,17 @@
+$ python3 -I check_algebra_examples.py
+quadratic control: det M(X) = {2: Fraction(-3, 1), 3: Fraction(6, 1), 4: Fraction(-3, 1)} = -3 X^2 (X-1)^2; rank M(1) = 2; anchored obstruction order d0 = 2
+open logarithmic example: weights 2,2; good-state scores ['0', '3', '3', '31/5', '32/5']; bad-state scores ['0', '-3', '-3', '0', '0']; balancing masses 17/150,8/75; value = ceiling = 16/25
+open logarithmic example: polynomial kernel with q(1)=1 found; degrees [2, 1, 2]; some negative coefficient: True
+  T=4: labels per player (A,B) incl. low = [11, 11]; pre-repair negative gain = 2.851e-02; repair mass = 5.000e-01; smallest-equilibrium TV distance to target = 1.100e-01; value = 0.420000 (ceiling 0.64)
+  T=8: labels per player (A,B) incl. low = [19, 19]; pre-repair negative gain = 9.746e-03; repair mass = 5.000e-01; smallest-equilibrium TV distance to target = 1.100e-01; value = 0.420000 (ceiling 0.64)
+  T=12: labels per player (A,B) incl. low = [27, 27]; pre-repair negative gain = 4.122e-03; repair mass = 2.360e-01; smallest-equilibrium TV distance to target = 5.192e-02; value = 0.536169 (ceiling 0.64)
+  T=16: labels per player (A,B) incl. low = [35, 35]; pre-repair negative gain = 1.876e-03; repair mass = 1.105e-01; smallest-equilibrium TV distance to target = 2.431e-02; value = 0.591385 (ceiling 0.64)
+  T=24: labels per player (A,B) incl. low = [51, 51]; pre-repair negative gain = 4.196e-04; repair mass = 2.520e-02; smallest-equilibrium TV distance to target = 5.545e-03; value = 0.628910 (ceiling 0.64)
+  T=32: labels per player (A,B) incl. low = [67, 67]; pre-repair negative gain = 9.671e-05; repair mass = 5.838e-03; smallest-equilibrium TV distance to target = 1.284e-03; value = 0.637431 (ceiling 0.64)
+open family: 2000 random perturbations (all data within 1/100) keep every strict inequality: OK
+time 101.3s
+ALL CHECKS PASSED
+
+real	1m45.673s
+user	0m0.092s
+sys	0m0.138s

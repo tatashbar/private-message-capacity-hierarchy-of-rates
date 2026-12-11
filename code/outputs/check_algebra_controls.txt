@@ -1,0 +1,7 @@
+$ python3 -I check_algebra_controls.py
+Fixed-offset determinant: -3 X^2 (X-1)^2; anchored obstruction order 2
+Open logarithmic control: exact exposure, signed kernel and actual strict repair PASS
+
+real	0m22.996s
+user	0m0.077s
+sys	0m0.107s

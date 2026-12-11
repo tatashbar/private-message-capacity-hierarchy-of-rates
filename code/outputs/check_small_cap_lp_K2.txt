@@ -1,0 +1,19 @@
+$ python3 -I check_small_cap_lp.py 2
+K=2: words solved exactly = 7364 (all words; 7300 infeasible); best word starting with A = 13/28; best word starting otherwise = 13/28
+K=2: best weak value = 13/28 = 0.4642857143; 4p = 4/7; lower bound on V*-V_K: 4p - best = 3/28 = 0.1071428571; times K^2 = 0.428571
+best scheme:
+  word (activation order): A1 B1 C1
+  state G  labels A1B1C2D1 mass 1/7
+  state M  labels A2B2C2D1 mass 1/7
+  state H  labels A1B2C1D1 mass 1/14
+  state H  labels A2B2C2D1 mass 1/14
+  state W  labels A2B1C2D1 mass 1/7
+  state E1 labels A2B2C2D1 mass 1/7
+  state F1 labels A2B2C2D1 mass 1/7
+  state U1 labels A2B2C1D1 mass 1/14
+  state U1 labels A2B2C2D1 mass 1/14
+time 3044.4s
+
+real	51m0.296s
+user	0m0.139s
+sys	0m0.139s

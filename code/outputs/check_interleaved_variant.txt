@@ -1,0 +1,7 @@
+$ python3 -I check_interleaved_variant.py
+Exact sparse exposed-path checks: 2336
+True weak welfare, strict legal schedules and independently computed smallest equilibrium: 40
+
+real	19m42.745s
+user	0m0.062s
+sys	0m0.217s

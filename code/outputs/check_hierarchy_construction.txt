@@ -1,0 +1,20 @@
+$ python3 -I check_hierarchy_construction.py
+ordered cases 1 455
+ordered cases 2 19570
+tiers=1 q=3 max_alphabet=7 weak_gap=1/70 strict_gap=0.021310627946
+tiers=1 q=4 max_alphabet=9 weak_gap=1/112 strict_gap=0.0132959822508
+tiers=1 q=10 max_alphabet=21 weak_gap=1/560 strict_gap=0.00264757841546
+tiers=2 q=3 max_alphabet=10 weak_gap=1/340 strict_gap=0.00442244136004
+tiers=2 q=4 max_alphabet=13 weak_gap=3/2080 strict_gap=0.00216141686592
+tiers=2 q=10 max_alphabet=31 weak_gap=3/24400 strict_gap=0.000182376640228
+tiers=3 q=3 max_alphabet=13 weak_gap=1/1378 strict_gap=0.00109992133929
+tiers=3 q=4 max_alphabet=17 weak_gap=3/11024 strict_gap=0.000410374991636
+tiers=3 q=10 max_alphabet=41 weak_gap=3/317720 strict_gap=1.40166571491e-05
+tiers=4 q=3 max_alphabet=16 weak_gap=1/5152 strict_gap=0.00029634629355
+tiers=4 q=4 max_alphabet=21 weak_gap=1/18176 strict_gap=8.33957692319e-05
+tiers=4 q=10 max_alphabet=51 weak_gap=1/1303680 strict_gap=1.13929157906e-06
+PASS
+
+real	2m6.379s
+user	0m0.062s
+sys	0m0.201s
