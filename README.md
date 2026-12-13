@@ -102,7 +102,7 @@ and Claude Fable 5.2 (Anthropic), inside his own AI modeling tool, Economic Mode
 https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance;
 the results, their proofs, the first programs and the first draft were obtained mainly with Astra 6.2; Claude
 Fable 5.2 was used for independent checks and for the corrections that came out of them. See the section of that
-name in the paper. The author is responsible for the content and for any errors.
+name in the paper. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments in separate readings and corrected them where needed. The author is responsible for the content and for any errors.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive
 Board, or IMF management.
